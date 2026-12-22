@@ -1,0 +1,39 @@
+unit_id,name,legends
+x_101,X-101,1
+belisarius_cawl,Belisarius Cawl,0
+thulia_ghuld,Thulia Ghuld,0
+skitarii_marshal,Skitarii Marshal,0
+sydonian_skatros,Sydonian Skatros,0
+tech_priest_dominus,Tech-priest Dominus,0
+tech_priest_enginseer,Tech-priest Enginseer,0
+tech_priest_manipulus,Tech-priest Manipulus,0
+technoarcheologist,Technoarcheologist,0
+cybernetica_datasmith,Cybernetica Datasmith,0
+skitarii_rangers,Skitarii Rangers,0
+skitarii_vanguard,Skitarii Vanguard,0
+skorpius_dunerider,Skorpius Dunerider,0
+terrax_pattern_termite,Terrax-pattern Termite,1
+archaeopter_fusilave,Archaeopter Fusilave,0
+archaeopter_stratoraptor,Archaeopter Stratoraptor,0
+corpuscarii_electro_priests,Corpuscarii Electro-priests,0
+fulgurite_electro_priests,Fulgurite Electro-priests,0
+hastarii_exterminators,Hastarii Exterminators,0
+hastarii_fusiliers,Hastarii Fusiliers,0
+kataphron_breachers,Kataphron Breachers,0
+kataphron_destroyers,Kataphron Destroyers,0
+pteraxii_skystalkers,Pteraxii Skystalkers,0
+pteraxii_sterylizors,Pteraxii Sterylizors,0
+servitor_battleclade,Servitor Battleclade,0
+sicarian_infiltrators,Sicarian Infiltrators,0
+sicarian_ruststalkers,Sicarian Ruststalkers,0
+secutarii_hoplites,Secutarii Hoplites,1
+secutarii_peltasts,Secutarii Peltasts,1
+serberys_raiders,Serberys Raiders,0
+serberys_sulphurhounds,Serberys Sulphurhounds,0
+archaeopter_transvector,Archaeopter Transvector,0
+skorpius_disintegrator,Skorpius Disintegrator,0
+ironstrider_ballistarii,Ironstrider Ballistarii,0
+kastelan_robots,Kastelan Robots,0
+onager_dunecrawler,Onager Dunecrawler,0
+sydonian_dragoons_with_radium_jezzails,Sydonian Dragoons With Radium Jezzails,0
+sydonian_dragoons_with_taser_lances,Sydonian Dragoons With Taser Lances,0

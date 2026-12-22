@@ -1,0 +1,11 @@
+V6.4.7 focused test release
+1. Import an exported V6.4.6 army JSON or create a new army.
+2. Attach eligible Leader and Support in Muster. Finalize and deploy.
+3. Select bodyguard, then each character's datasheet. Below-board list must always show Leader, Support, Bodyguard.
+4. Check one formation Battle-shock checkbox; all living members should be affected. Undo and redo.
+5. Assign reserves, return to Awaiting Deployment, deploy normally, return to Awaiting Deployment again.
+6. Verify no generic Reserve or Attach/Detach buttons below battlefield.
+7. Remove a character in its datasheet; verify display updates and undo.
+8. Verify Scout eligibility remains unchanged.
+9. On iPad over local HTTP, drag a token and objective; tap to open datasheet; verify no unwanted page scroll.
+Limitations: browser runtime not tested (Chromium binary unavailable); touch support experimental. Full transports, enhancements, complete wargear, PWA/offline installation and Tau battlefield not implemented in this release. Existing rule/data limitations remain.

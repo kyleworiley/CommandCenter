@@ -1,0 +1,95 @@
+{
+  "D": {
+    "unit_special_abilities": {
+      "unit_id": "str",
+      "ability_id": "str"
+    },
+    "weapon_profiles": {
+      "profile_id": "str",
+      "weapon_id": "str",
+      "mode": "str",
+      "type": "str",
+      "range": "str",
+      "attacks": "str",
+      "skill": "str",
+      "strength": "str",
+      "ap": "str",
+      "damage": "str"
+    },
+    "weapon_profile_abilities": {
+      "profile_id": "str",
+      "ability_id": "str",
+      "value": "str",
+      "target": "str"
+    },
+    "unit_weapons": {
+      "unit_id": "str",
+      "profile_id": "str"
+    },
+    "unit_faction_rules": {
+      "unit_id": "str",
+      "rule_id": "str"
+    },
+    "unit_abilities": {
+      "ability_id": "str",
+      "name": "str",
+      "summary": "str"
+    },
+    "stat_profiles": {
+      "stat_profile_id": "str",
+      "m": "str",
+      "t": "str",
+      "sv": "str",
+      "w": "str",
+      "ld": "str",
+      "oc": "str",
+      "invulnerable_save": "str"
+    },
+    "weapons": {
+      "weapon_id": "str",
+      "name": "str"
+    },
+    "units": {
+      "unit_id": "str",
+      "name": "str",
+      "legends": "str"
+    },
+    "unit_stat_profiles": {
+      "unit_id": "str",
+      "stat_profile_id": "str"
+    },
+    "weapon_abilities": {
+      "ability_id": "str",
+      "name": "str"
+    },
+    "unit_points": {
+      "unit_id": "str",
+      "models": "str",
+      "points": "str"
+    },
+    "faction_rules": {
+      "rule_id": "str",
+      "name": "str"
+    }
+  },
+  "RULES": {
+    "keywords": {
+      "unit_id": "str",
+      "keyword": "str",
+      "kind": "str"
+    },
+    "strats": {
+      "name": "str",
+      "cost": "int",
+      "det": "str",
+      "type": "str",
+      "phase": "str",
+      "side": "str",
+      "text": "str"
+    },
+    "triggers": {
+      "ability_id": "str",
+      "phase": "str"
+    }
+  }
+}

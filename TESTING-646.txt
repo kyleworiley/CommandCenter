@@ -1,0 +1,9 @@
+V6.4.6 targeted regression test
+1. New army, select Warlord, finalize. No Begin Deployment button.
+2. Awaiting Deployment: normal and strategic reserve options; Deep Strike instead for eligible formations.
+3. Assign reserve without placing a token; return to setup and deploy.
+4. Deployed unit: no generic Reserve button. Start battle and verify no generic Reserve button.
+5. Muster: Export Army List (JSON), Export Army Text; no Export Save or Import Save.
+6. Import exported list from List Manager. Verify roster and attachments.
+7. Restart battle and verify deployment options return.
+Browser gameplay not verified. Transport, enhancement, full wargear and Tau gameplay remain unfinished.

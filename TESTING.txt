@@ -1,0 +1,10 @@
+V6.4.5 TEST BUILD — not a complete release
+Extract all files, open index.html in Chrome. New storage keys isolate prior version.
+1. New AdMech list at 1000/2000 points; verify blank roster and size.
+2. Add units, verify categories and independent scrolling; select Warlord.
+3. Attach eligible character in roster; detach; undo/redo.
+4. Export JSON and text; return to manager and import JSON; compare roster.
+5. Finalize legal list; declare reserves; begin deployment; verify reserve buttons disappear.
+6. Deploy combined formation; select objectives; start battle; check phase reminders and undo.
+7. Restart and verify roster retained and pre-deployment returns.
+Known limitations: transport management, enhancements, full wargear, full Tau gameplay and full legality validation are not implemented. Existing reserve checks and attachment data are inherited and not newly rules-validated. Browser gameplay tests not run. Tau remains draft-only. Do not use this build as sole rules authority.

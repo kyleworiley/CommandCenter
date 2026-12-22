@@ -1,0 +1,8 @@
+V6.4.9 INTERMEDIATE PREVIEW
+1. Repeat all 16 V6.4.8 tests.
+2. Verify no permanent selected-unit panel below map; selected formation controls now in right panel.
+3. Place 12 formations, four across and three deep, in deployment zone; test expand/restore and drag.
+4. Click objective, assign models in range and enemy OC, close and verify status. Existing one-objective-per-unit limitation remains.
+5. Configure Dominus, Manipulus, Kataphrons, Kastelans, Onager, Servitors, Serberys and other configurable AdMech units. Check against source wording. Export/import, casualties and Undo.
+6. Check fixed loadouts and specialist model defaults.
+LIMITS: equipment groups transcribed from supplied reference extract, not independently validated in browser or fully audited against original HTML. Non-Skitarii weapon profiles and wargear abilities are still source reference, not dynamically filtered. Pricing, transport, universal abilities, melee selection, complete Battle-shock and Tau gameplay remain incomplete. Objective and token sizing unverified on iPad. No full runtime regression test.
