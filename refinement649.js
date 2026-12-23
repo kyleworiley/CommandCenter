@@ -1,4 +1,4 @@
-// V6.4.9: explicit equipment groups, stored on each model.
+// V6.4.10.1: explicit equipment groups, stored on each model.
 const rules649={};
 function rule649(id,base,choices,eligible=()=>true,limit=()=>Infinity){(rules649[id]??=[]).push({base,choices,eligible,limit})}
 const any649=()=>true, nonAlpha649=i=>i>0;

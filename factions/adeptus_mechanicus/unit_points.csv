@@ -1,112 +1,71 @@
-unit_id,models,points
-x_101,1,40
-belisarius_cawl,1,245
-thulia_ghuld,1,205
-skitarii_marshal,1,30
-sydonian_skatros,1,45
-tech_priest_dominus,1,60
-tech_priest_enginseer,1,65
-tech_priest_manipulus,1,60
-technoarcheologist,1,45
-cybernetica_datasmith,1,20
-skitarii_rangers,10,85
-skitarii_vanguard,10,80
-skorpius_dunerider,1,75
-skorpius_dunerider,1,75
-skorpius_dunerider,1,75
-skorpius_dunerider,1,75
-terrax_pattern_termite,1,200
-archaeopter_fusilave,1,160
-archaeopter_stratoraptor,1,185
-corpuscarii_electro_priests,5,50
-corpuscarii_electro_priests,10,100
-fulgurite_electro_priests,5,55
-fulgurite_electro_priests,10,110
-hastarii_exterminators,5,90
-hastarii_exterminators,5,90
-hastarii_exterminators,5,90
-hastarii_exterminators,5,90
-hastarii_fusiliers,5,105
-hastarii_fusiliers,5,105
-hastarii_fusiliers,5,105
-hastarii_fusiliers,5,105
-kataphron_breachers,3,130
-kataphron_breachers,6,260
-kataphron_destroyers,3,100
-kataphron_destroyers,6,200
-pteraxii_skystalkers,5,75
-pteraxii_skystalkers,10,150
-pteraxii_skystalkers,5,75
-pteraxii_skystalkers,10,150
-pteraxii_skystalkers,5,75
-pteraxii_skystalkers,10,150
-pteraxii_skystalkers,5,75
-pteraxii_skystalkers,10,150
-pteraxii_sterylizors,5,75
-pteraxii_sterylizors,10,150
-pteraxii_sterylizors,5,75
-pteraxii_sterylizors,10,150
-pteraxii_sterylizors,5,75
-pteraxii_sterylizors,10,150
-pteraxii_sterylizors,5,75
-pteraxii_sterylizors,10,150
-servitor_battleclade,9,75
-servitor_battleclade,9,75
-servitor_battleclade,9,75
-servitor_battleclade,9,75
-sicarian_infiltrators,5,75
-sicarian_infiltrators,10,155
-sicarian_infiltrators,5,75
-sicarian_infiltrators,10,155
-sicarian_infiltrators,5,75
-sicarian_infiltrators,10,155
-sicarian_infiltrators,5,75
-sicarian_infiltrators,10,155
-sicarian_ruststalkers,5,75
-sicarian_ruststalkers,10,160
-sicarian_ruststalkers,5,75
-sicarian_ruststalkers,10,160
-sicarian_ruststalkers,5,75
-sicarian_ruststalkers,10,160
-sicarian_ruststalkers,5,75
-sicarian_ruststalkers,10,160
-serberys_raiders,3,60
-serberys_raiders,6,105
-serberys_sulphurhounds,3,55
-serberys_sulphurhounds,6,95
-archaeopter_transvector,1,145
-skorpius_disintegrator,1,170
-skorpius_disintegrator,1,170
-ironstrider_ballistarii,1,85
-ironstrider_ballistarii,2,170
-ironstrider_ballistarii,3,265
-ironstrider_ballistarii,1,85
-ironstrider_ballistarii,2,170
-ironstrider_ballistarii,3,265
-ironstrider_ballistarii,1,85
-ironstrider_ballistarii,2,170
-ironstrider_ballistarii,3,265
-ironstrider_ballistarii,1,85
-ironstrider_ballistarii,2,170
-ironstrider_ballistarii,3,265
-ironstrider_ballistarii,1,85
-ironstrider_ballistarii,2,170
-ironstrider_ballistarii,3,265
-ironstrider_ballistarii,1,85
-ironstrider_ballistarii,2,170
-ironstrider_ballistarii,3,265
-kastelan_robots,2,150
-kastelan_robots,4,320
-kastelan_robots,2,150
-kastelan_robots,4,320
-kastelan_robots,2,150
-kastelan_robots,4,320
-kastelan_robots,2,150
-kastelan_robots,4,320
-onager_dunecrawler,1,160
-sydonian_dragoons_with_radium_jezzails,1,50
-sydonian_dragoons_with_radium_jezzails,2,90
-sydonian_dragoons_with_radium_jezzails,3,130
-sydonian_dragoons_with_taser_lances,1,60
-sydonian_dragoons_with_taser_lances,2,120
-sydonian_dragoons_with_taser_lances,3,170
+unit_id,models,from_unit,points,source
+x_101,1,1,40,legacy baseline
+belisarius_cawl,1,1,245,MFM v1.7
+thulia_ghuld,1,1,205,MFM v1.7
+skitarii_marshal,1,1,30,MFM v1.7
+sydonian_skatros,1,1,45,MFM v1.7
+tech_priest_dominus,1,1,60,MFM v1.7
+tech_priest_enginseer,1,1,65,MFM v1.7
+tech_priest_manipulus,1,1,60,MFM v1.7
+technoarcheologist,1,1,45,MFM v1.7
+cybernetica_datasmith,1,1,20,MFM v1.7
+skitarii_rangers,10,1,85,MFM v1.7
+skitarii_vanguard,10,1,80,MFM v1.7
+skorpius_dunerider,1,1,75,MFM v1.7
+skorpius_dunerider,1,4,85,MFM v1.7
+terrax_pattern_termite,1,1,200,legacy baseline
+archaeopter_fusilave,1,1,160,MFM v1.7
+archaeopter_stratoraptor,1,1,185,MFM v1.7
+corpuscarii_electro_priests,5,1,50,MFM v1.7
+corpuscarii_electro_priests,10,1,100,MFM v1.7
+fulgurite_electro_priests,5,1,55,MFM v1.7
+fulgurite_electro_priests,10,1,110,MFM v1.7
+hastarii_exterminators,5,1,90,MFM v1.7
+hastarii_exterminators,5,3,105,MFM v1.7
+hastarii_fusiliers,5,1,105,MFM v1.7
+hastarii_fusiliers,5,3,120,MFM v1.7
+kataphron_breachers,3,1,130,MFM v1.7
+kataphron_breachers,6,1,260,MFM v1.7
+kataphron_destroyers,3,1,100,MFM v1.7
+kataphron_destroyers,6,1,200,MFM v1.7
+pteraxii_skystalkers,5,1,75,MFM v1.7
+pteraxii_skystalkers,10,1,150,MFM v1.7
+pteraxii_skystalkers,5,3,85,MFM v1.7
+pteraxii_skystalkers,10,3,160,MFM v1.7
+pteraxii_sterylizors,5,1,75,MFM v1.7
+pteraxii_sterylizors,10,1,150,MFM v1.7
+pteraxii_sterylizors,5,3,85,MFM v1.7
+pteraxii_sterylizors,10,3,160,MFM v1.7
+servitor_battleclade,9,1,75,MFM v1.7
+servitor_battleclade,9,3,85,MFM v1.7
+sicarian_infiltrators,5,1,75,MFM v1.7
+sicarian_infiltrators,10,1,155,MFM v1.7
+sicarian_infiltrators,5,3,85,MFM v1.7
+sicarian_infiltrators,10,3,165,MFM v1.7
+sicarian_ruststalkers,5,1,75,MFM v1.7
+sicarian_ruststalkers,10,1,160,MFM v1.7
+sicarian_ruststalkers,5,3,85,MFM v1.7
+sicarian_ruststalkers,10,3,170,MFM v1.7
+serberys_raiders,3,1,60,MFM v1.7
+serberys_raiders,6,1,105,MFM v1.7
+serberys_sulphurhounds,3,1,55,MFM v1.7
+serberys_sulphurhounds,6,1,95,MFM v1.7
+archaeopter_transvector,1,1,145,MFM v1.7
+skorpius_disintegrator,1,1,170,MFM v1.7
+ironstrider_ballistarii,1,1,85,MFM v1.7
+ironstrider_ballistarii,2,1,170,MFM v1.7
+ironstrider_ballistarii,3,1,265,MFM v1.7
+ironstrider_ballistarii,1,3,100,MFM v1.7
+ironstrider_ballistarii,2,3,185,MFM v1.7
+ironstrider_ballistarii,3,3,280,MFM v1.7
+kastelan_robots,2,1,150,MFM v1.7
+kastelan_robots,4,1,320,MFM v1.7
+kastelan_robots,2,3,180,MFM v1.7
+kastelan_robots,4,3,350,MFM v1.7
+onager_dunecrawler,1,1,160,MFM v1.7
+sydonian_dragoons_with_radium_jezzails,1,1,50,MFM v1.7
+sydonian_dragoons_with_radium_jezzails,2,1,90,MFM v1.7
+sydonian_dragoons_with_radium_jezzails,3,1,130,MFM v1.7
+sydonian_dragoons_with_taser_lances,1,1,60,MFM v1.7
+sydonian_dragoons_with_taser_lances,2,1,120,MFM v1.7
+sydonian_dragoons_with_taser_lances,3,1,170,MFM v1.7

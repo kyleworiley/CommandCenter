@@ -1,0 +1,246 @@
+unit_id,keyword,kind
+x_101,INFANTRY,unit
+x_101,IMPERIUM,unit
+x_101,CHARACTER,unit
+x_101,EPIC HERO,unit
+x_101,CULT MECHANICUS,unit
+x_101,X-101,unit
+x_101,ADEPTUS MECHANICUS,faction
+belisarius_cawl,MONSTER,unit
+belisarius_cawl,CHARACTER,unit
+belisarius_cawl,MOBILE,unit
+belisarius_cawl,EPIC HERO,unit
+belisarius_cawl,IMPERIUM,unit
+belisarius_cawl,TECH-PRIEST,unit
+belisarius_cawl,CULT MECHANICUS,unit
+belisarius_cawl,BELISARIUS CAWL,unit
+belisarius_cawl,ADEPTUS MECHANICUS,faction
+thulia_ghuld,MONSTER,unit
+thulia_ghuld,CHARACTER,unit
+thulia_ghuld,MOBILE,unit
+thulia_ghuld,EPIC HERO,unit
+thulia_ghuld,IMPERIUM,unit
+thulia_ghuld,CULT MECHANICUS,unit
+thulia_ghuld,TECH-PRIEST,unit
+thulia_ghuld,THULIA GHULD,unit
+thulia_ghuld,ADEPTUS MECHANICUS,faction
+skitarii_marshal,INFANTRY,unit
+skitarii_marshal,CHARACTER,unit
+skitarii_marshal,IMPERIUM,unit
+skitarii_marshal,SKITARII,unit
+skitarii_marshal,MARSHAL,unit
+skitarii_marshal,ADEPTUS MECHANICUS,faction
+sydonian_skatros,INFANTRY,unit
+sydonian_skatros,CHARACTER,unit
+sydonian_skatros,IMPERIUM,unit
+sydonian_skatros,SKITARII,unit
+sydonian_skatros,SYDONIAN,unit
+sydonian_skatros,SKATROS,unit
+sydonian_skatros,ADEPTUS MECHANICUS,faction
+tech_priest_dominus,IMPERIUM,unit
+tech_priest_dominus,INFANTRY,unit
+tech_priest_dominus,CHARACTER,unit
+tech_priest_dominus,CULT MECHANICUS,unit
+tech_priest_dominus,TECH-PRIEST,unit
+tech_priest_dominus,DOMINUS,unit
+tech_priest_dominus,ADEPTUS MECHANICUS,faction
+tech_priest_enginseer,IMPERIUM,unit
+tech_priest_enginseer,INFANTRY,unit
+tech_priest_enginseer,CHARACTER,unit
+tech_priest_enginseer,CULT MECHANICUS,unit
+tech_priest_enginseer,TECH-PRIEST,unit
+tech_priest_enginseer,ENGINSEER,unit
+tech_priest_enginseer,ADEPTUS MECHANICUS,faction
+tech_priest_manipulus,IMPERIUM,unit
+tech_priest_manipulus,INFANTRY,unit
+tech_priest_manipulus,CHARACTER,unit
+tech_priest_manipulus,CULT MECHANICUS,unit
+tech_priest_manipulus,TECH-PRIEST,unit
+tech_priest_manipulus,MANIPULUS,unit
+tech_priest_manipulus,ADEPTUS MECHANICUS,faction
+technoarcheologist,INFANTRY,unit
+technoarcheologist,CHARACTER,unit
+technoarcheologist,IMPERIUM,unit
+technoarcheologist,CULT MECHANICUS,unit
+technoarcheologist,TECH-PRIEST,unit
+technoarcheologist,TECHNOARCHEOLOGIST,unit
+technoarcheologist,ADEPTUS MECHANICUS,faction
+cybernetica_datasmith,VEHICLE,unit
+cybernetica_datasmith,CHARACTER,unit
+cybernetica_datasmith,IMPERIUM,unit
+cybernetica_datasmith,LEGIO CYBERNETICA,unit
+cybernetica_datasmith,TECH-PRIEST,unit
+cybernetica_datasmith,CYBERNETICA DATASMITH,unit
+cybernetica_datasmith,ADEPTUS MECHANICUS,faction
+skitarii_rangers,INFANTRY,unit
+skitarii_rangers,BATTLELINE,unit
+skitarii_rangers,IMPERIUM,unit
+skitarii_rangers,SKITARII,unit
+skitarii_rangers,RANGERS,unit
+skitarii_rangers,ADEPTUS MECHANICUS,faction
+skitarii_vanguard,INFANTRY,unit
+skitarii_vanguard,BATTLELINE,unit
+skitarii_vanguard,IMPERIUM,unit
+skitarii_vanguard,SKITARII,unit
+skitarii_vanguard,VANGUARD,unit
+skitarii_vanguard,ADEPTUS MECHANICUS,faction
+skorpius_dunerider,VEHICLE,unit
+skorpius_dunerider,TRANSPORT,unit
+skorpius_dunerider,DEDICATED TRANSPORT,unit
+skorpius_dunerider,IMPERIUM,unit
+skorpius_dunerider,FRAME,unit
+skorpius_dunerider,SKITARII,unit
+skorpius_dunerider,SMOKE,unit
+skorpius_dunerider,SKORPIUS DUNERIDER,unit
+skorpius_dunerider,ADEPTUS MECHANICUS,faction
+terrax_pattern_termite,VEHICLE,unit
+terrax_pattern_termite,FRAME,unit
+terrax_pattern_termite,IMPERIUM,unit
+terrax_pattern_termite,TRANSPORT,unit
+terrax_pattern_termite,DEDICATED TRANSPORT,unit
+terrax_pattern_termite,TERRAX-PATTERN TERMITE,unit
+terrax_pattern_termite,ADEPTUS MECHANICUS,faction
+archaeopter_fusilave,VEHICLE,unit
+archaeopter_fusilave,AIRCRAFT,unit
+archaeopter_fusilave,FLY,unit
+archaeopter_fusilave,IMPERIUM,unit
+archaeopter_fusilave,SKITARII,unit
+archaeopter_fusilave,ARCHAEOPTER FUSILAVE,unit
+archaeopter_fusilave,ADEPTUS MECHANICUS,faction
+archaeopter_stratoraptor,VEHICLE,unit
+archaeopter_stratoraptor,AIRCRAFT,unit
+archaeopter_stratoraptor,FLY,unit
+archaeopter_stratoraptor,IMPERIUM,unit
+archaeopter_stratoraptor,SKITARII,unit
+archaeopter_stratoraptor,ARCHAEOPTER STRATORAPTOR,unit
+archaeopter_stratoraptor,ADEPTUS MECHANICUS,faction
+corpuscarii_electro_priests,INFANTRY,unit
+corpuscarii_electro_priests,IMPERIUM,unit
+corpuscarii_electro_priests,CULT MECHANICUS,unit
+corpuscarii_electro_priests,CORPUSCARII,unit
+corpuscarii_electro_priests,ELECTRO-PRIESTS,unit
+corpuscarii_electro_priests,ADEPTUS MECHANICUS,faction
+fulgurite_electro_priests,INFANTRY,unit
+fulgurite_electro_priests,IMPERIUM,unit
+fulgurite_electro_priests,CULT MECHANICUS,unit
+fulgurite_electro_priests,ELECTRO-PRIESTS,unit
+fulgurite_electro_priests,FULGURITE,unit
+fulgurite_electro_priests,ADEPTUS MECHANICUS,faction
+hastarii_exterminators,INFANTRY,unit
+hastarii_exterminators,IMPERIUM,unit
+hastarii_exterminators,SKITARII,unit
+hastarii_exterminators,HASTARII,unit
+hastarii_exterminators,EXTERMINATORS,unit
+hastarii_exterminators,ADEPTUS MECHANICUS,faction
+hastarii_fusiliers,INFANTRY,unit
+hastarii_fusiliers,IMPERIUM,unit
+hastarii_fusiliers,SKITARII,unit
+hastarii_fusiliers,HASTARII,unit
+hastarii_fusiliers,FUSILIERS,unit
+hastarii_fusiliers,ADEPTUS MECHANICUS,faction
+kataphron_breachers,INFANTRY,unit
+kataphron_breachers,IMPERIUM,unit
+kataphron_breachers,CULT MECHANICUS,unit
+kataphron_breachers,KATAPHRON,unit
+kataphron_breachers,BREACHERS,unit
+kataphron_breachers,ADEPTUS MECHANICUS,faction
+kataphron_destroyers,INFANTRY,unit
+kataphron_destroyers,IMPERIUM,unit
+kataphron_destroyers,CULT MECHANICUS,unit
+kataphron_destroyers,KATAPHRON,unit
+kataphron_destroyers,DESTROYERS,unit
+kataphron_destroyers,ADEPTUS MECHANICUS,faction
+pteraxii_skystalkers,INFANTRY,unit
+pteraxii_skystalkers,FLY,unit
+pteraxii_skystalkers,JUMP PACK,unit
+pteraxii_skystalkers,GRENADES,unit
+pteraxii_skystalkers,IMPERIUM,unit
+pteraxii_skystalkers,SKITARII,unit
+pteraxii_skystalkers,PTERAXII,unit
+pteraxii_skystalkers,SKYSTALKERS,unit
+pteraxii_skystalkers,ADEPTUS MECHANICUS,faction
+pteraxii_sterylizors,INFANTRY,unit
+pteraxii_sterylizors,FLY,unit
+pteraxii_sterylizors,JUMP PACK,unit
+pteraxii_sterylizors,IMPERIUM,unit
+pteraxii_sterylizors,SKITARII,unit
+pteraxii_sterylizors,PTERAXII,unit
+pteraxii_sterylizors,STERYLIZORS,unit
+pteraxii_sterylizors,ADEPTUS MECHANICUS,faction
+servitor_battleclade,INFANTRY,unit
+servitor_battleclade,IMPERIUM,unit
+servitor_battleclade,CULT MECHANICUS,unit
+servitor_battleclade,SERVITOR BATTLECLADE,unit
+servitor_battleclade,ADEPTUS MECHANICUS,faction
+sicarian_infiltrators,INFANTRY,unit
+sicarian_infiltrators,IMPERIUM,unit
+sicarian_infiltrators,SKITARII,unit
+sicarian_infiltrators,SICARIAN,unit
+sicarian_infiltrators,INFILTRATORS,unit
+sicarian_infiltrators,ADEPTUS MECHANICUS,faction
+sicarian_ruststalkers,INFANTRY,unit
+sicarian_ruststalkers,IMPERIUM,unit
+sicarian_ruststalkers,SKITARII,unit
+sicarian_ruststalkers,SICARIAN,unit
+sicarian_ruststalkers,RUSTSTALKERS,unit
+sicarian_ruststalkers,ADEPTUS MECHANICUS,faction
+serberys_raiders,MOUNTED,unit
+serberys_raiders,IMPERIUM,unit
+serberys_raiders,SKITARII,unit
+serberys_raiders,SERBERYS RAIDERS,unit
+serberys_raiders,ADEPTUS MECHANICUS,faction
+serberys_sulphurhounds,MOUNTED,unit
+serberys_sulphurhounds,IMPERIUM,unit
+serberys_sulphurhounds,SKITARII,unit
+serberys_sulphurhounds,SERBERYS SULPHURHOUNDS,unit
+serberys_sulphurhounds,ADEPTUS MECHANICUS,faction
+archaeopter_transvector,VEHICLE,unit
+archaeopter_transvector,TRANSPORT,unit
+archaeopter_transvector,FLY,unit
+archaeopter_transvector,IMPERIUM,unit
+archaeopter_transvector,SKITARII,unit
+archaeopter_transvector,ARCHAEOPTER TRANSVECTOR,unit
+archaeopter_transvector,ADEPTUS MECHANICUS,faction
+skorpius_disintegrator,VEHICLE,unit
+skorpius_disintegrator,IMPERIUM,unit
+skorpius_disintegrator,FRAME,unit
+skorpius_disintegrator,SKITARII,unit
+skorpius_disintegrator,SMOKE,unit
+skorpius_disintegrator,SKORPIUS DISINTEGRATOR,unit
+skorpius_disintegrator,ADEPTUS MECHANICUS,faction
+ironstrider_ballistarii,VEHICLE,unit
+ironstrider_ballistarii,WALKER,unit
+ironstrider_ballistarii,SMOKE,unit
+ironstrider_ballistarii,IMPERIUM,unit
+ironstrider_ballistarii,SKITARII,unit
+ironstrider_ballistarii,IRONSTRIDER BALLISTARII,unit
+ironstrider_ballistarii,ADEPTUS MECHANICUS,faction
+kastelan_robots,VEHICLE,unit
+kastelan_robots,WALKER,unit
+kastelan_robots,IMPERIUM,unit
+kastelan_robots,LEGIO CYBERNETICA,unit
+kastelan_robots,KASTELAN ROBOTS,unit
+kastelan_robots,ADEPTUS MECHANICUS,faction
+onager_dunecrawler,VEHICLE,unit
+onager_dunecrawler,WALKER,unit
+onager_dunecrawler,IMPERIUM,unit
+onager_dunecrawler,SKITARII,unit
+onager_dunecrawler,SMOKE,unit
+onager_dunecrawler,ONAGER DUNECRAWLER,unit
+onager_dunecrawler,ADEPTUS MECHANICUS,faction
+sydonian_dragoons_with_radium_jezzails,VEHICLE,unit
+sydonian_dragoons_with_radium_jezzails,WALKER,unit
+sydonian_dragoons_with_radium_jezzails,SMOKE,unit
+sydonian_dragoons_with_radium_jezzails,IMPERIUM,unit
+sydonian_dragoons_with_radium_jezzails,SKITARII,unit
+sydonian_dragoons_with_radium_jezzails,SYDONIAN,unit
+sydonian_dragoons_with_radium_jezzails,DRAGOONS WITH RADIUM JEZZAILS,unit
+sydonian_dragoons_with_radium_jezzails,ADEPTUS MECHANICUS,faction
+sydonian_dragoons_with_taser_lances,VEHICLE,unit
+sydonian_dragoons_with_taser_lances,WALKER,unit
+sydonian_dragoons_with_taser_lances,SMOKE,unit
+sydonian_dragoons_with_taser_lances,IMPERIUM,unit
+sydonian_dragoons_with_taser_lances,SKITARII,unit
+sydonian_dragoons_with_taser_lances,SYDONIAN,unit
+sydonian_dragoons_with_taser_lances,DRAGOONS WITH TASER LANCES,unit
+sydonian_dragoons_with_taser_lances,ADEPTUS MECHANICUS,faction
