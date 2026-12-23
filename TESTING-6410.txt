@@ -1,0 +1,12 @@
+V6.4.10.1 intermediate preview
+1. Import older army JSON; verify matched unit prices and attachments.
+2. Ironstrider: select lascannon, +5 each; third unit tier; switch back.
+3. Disintegrator: Ferrumite cannon +10.
+4. Select Cohort Cybernetica, configure eligible Tech-Priest, Necromechanic +40; Cawl no options.
+5. Verify enhancement limits, duplicate exclusion, detachment removal warning, export/import.
+6. Verify enhancement text red on battlefield (automatic effects not complete).
+7. iPad landscape: compact ribbon, previous/next, CP, undo/redo, menu, deployment start.
+8. Verify full board, four across three deep, token count visible, scroll blank board area, drag tokens and objectives.
+9. Verify numeric input selection, datasheet backdrop dismissal and sticky close. Action dialogs retain explicit close.
+10. Verify existing 6.4.9 behavior and save/resume.
+Limitations: browser navigation blocked by administrator in build environment; no runtime or iPad verification. Full equipment audit, automatic enhancement modifiers, special unit upgrades (e.g. Cybercanids), TL-4Ø9 eligibility, transport, melee selection, universal ability engine, pending-edit confirmation, Tau and Legends repricing remain incomplete. Pricing source covers 34 matched AdMech units and 34 enhancement/upgrade entries; selection only supports explicit model-only eligibility. Existing data retains unmatched Legends prices. No guarantee all inherited equipment rules are correct.

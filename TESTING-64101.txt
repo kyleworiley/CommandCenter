@@ -1,0 +1,3 @@
+V6.4.10.1 points correction
+34 official datasheets, 68 tier/size cases checked. Correct exact card header and container extraction. Catalog shows next-copy tier and removes duplicate buttons. Repricing also restores known legacy base values. Runtime browser/iPad not tested.
+Import prior army JSON or create new army. Datasmith 20, Dunerider 75 (fourth 85), combined 95. Kastelan 2/150 or 4/320, third 180/350. Ironstrider +5 per lascannon, Disintegrator +10 Ferrumite. Check undo/redo, export/import and enhancement cost. Separate storage key; export army from prior version first.

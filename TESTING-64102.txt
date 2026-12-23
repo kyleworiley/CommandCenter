@@ -1,0 +1,7 @@
+V6.4.10.2 — pricing consolidation
+Canonical points: factions/<id>/unit_points.csv; weapon_upgrade_points.csv; AdMech enhancements.csv.
+Run python build_data.py after editing CSVs. Generated JS is not a master source.
+36 AdMech units, 70 rows (68 official + 2 legacy); 43 Tau units, 75 official rows.
+Tau remains draft muster only; paid upgrades and enhancements not wired into Tau UI.
+Desktop: add Datasmith 20, Dunerider 75, combined 95; fourth Dunerider 85; test duplicate tiers, paid upgrades, enhancement, import, undo/redo. Then iPad regression.
+No browser runtime or iPad tests performed for this release. Separate storage key; export previous army before switching.
